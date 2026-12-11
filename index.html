@@ -1,0 +1,53 @@
+<!-- Ramith Weerasinghe Kulatunga, December 4, 2026, WEB 114 Final Project -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Cube Timer</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+	<header>
+		<h1>Cube Timer</h1>
+		<p>Scramble the cube, start the timer, try to beat your goal.</p>
+	</header>
+
+	<main>
+		<section class="card">
+			<h2>Scramble</h2>
+			<p id="scramble"></p>
+			<button type="button" id="newScramble">New Scramble</button>
+		</section>
+
+		<section class="card red">
+			<h2>Timer</h2>
+			<p id="time">0.00</p>
+			<p id="message">Press the button to start.</p>
+			<button type="button" id="startStop">Start</button>
+			<p class="goal">
+				<label for="goal">Goal time in seconds</label>
+				<input type="number" id="goal" min="1" step="0.5" value="60">
+			</p>
+		</section>
+
+		<section class="card green">
+			<h2>Session</h2>
+			<p>Solves: <span id="count">0</span></p>
+			<p>Best: <span id="best">none</span></p>
+			<p>Average: <span id="average">none</span></p>
+			<ol id="solves"></ol>
+			<button type="button" id="clear">Clear Session</button>
+		</section>
+	</main>
+
+	<footer>
+		<p>Ramith Weerasinghe Kulatunga, WEB 114 Final Project, 2026</p>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+
+</html>

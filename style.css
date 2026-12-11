@@ -1,0 +1,144 @@
+/* Ramith Weerasinghe Kulatunga, December 4, 2026, WEB 114 Final Project */
+
+/* Colors are the six stickers of a Rubik's cube:
+   #ffffff white, 
+   #ffd500 yellow, 
+   #b71234 red,
+   #ff5800 orange, 
+   #0046ad blue, 
+   #009b48 green 
+   */
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 1.1em;
+	line-height: 1.5;
+	color: #ffffff;
+	background-color: #1b1b1f;
+}
+
+header {
+	padding: 1.5em 1em;
+	text-align: center;
+	border-bottom: 6px solid #ffd500;
+}
+
+header h1 {
+	margin: 0;
+	font-size: 2.4em;
+	color: #ffd500;
+}
+
+header p {
+	margin: 0;
+}
+
+/* Three cards side by side on a wide screen */
+main {
+	display: grid;
+	grid-template-columns: 1fr 1.4fr 1fr;
+	gap: 1.5em;
+	width: 92%;
+	max-width: 70em;
+	margin: 2em auto;
+}
+
+.card {
+	padding: 1.5em;
+	text-align: center;
+	background-color: #2a2a31;
+	border-top: 6px solid #0046ad;
+	border-radius: 8px;
+}
+
+.red {
+	border-top-color: #b71234;
+}
+
+.green {
+	border-top-color: #009b48;
+}
+
+h2 {
+	margin: 0 0 0.5em 0;
+	font-size: 1.3em;
+}
+
+#scramble {
+	font-family: "Courier New", Courier, monospace;
+	font-size: 1.3em;
+	font-weight: bold;
+	color: #ffd500;
+}
+
+#time {
+	margin: 0;
+	font-family: "Courier New", Courier, monospace;
+	font-size: 4.5em;
+	font-weight: bold;
+}
+
+#message {
+	min-height: 3em;
+}
+
+button {
+	padding: 0.7em 1.5em;
+	font-size: 1em;
+	font-weight: bold;
+	color: #1b1b1f;
+	background-color: #ffd500;
+	border: none;
+	border-radius: 6px;
+	cursor: pointer;
+}
+
+button:hover,
+button:focus {
+	background-color: #ffffff;
+}
+
+#startStop {
+	width: 100%;
+	font-size: 1.3em;
+}
+
+.goal label {
+	display: block;
+}
+
+.goal input {
+	width: 6em;
+	padding: 0.4em;
+	font-size: 1em;
+	text-align: center;
+}
+
+#solves {
+	padding-left: 2.5em;
+	text-align: left;
+	font-family: "Courier New", Courier, monospace;
+}
+
+footer {
+	padding: 1em;
+	font-size: 0.9em;
+	text-align: center;
+	color: #b5b5bd;
+}
+
+/* Phone and small tablet: cards stack */
+@media (max-width: 800px) {
+	main {
+		grid-template-columns: 1fr;
+	}
+
+	#time {
+		font-size: 3.5em;
+	}
+}
